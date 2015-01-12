@@ -1,4 +1,8 @@
 # Mia Yoshida
+## Contact
+
+*Email 
+*Phone
 
 ##Bio
 
@@ -13,4 +17,5 @@ Short description yourself, major, and why this major
 
 * Experience A
 * Experience B 
+
 
