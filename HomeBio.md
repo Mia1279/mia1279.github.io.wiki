@@ -1,12 +1,11 @@
 # Mia Yoshida
 ## Contact
 
-*Email 
-*Phone
-
+*myoshida@eagles.ewu.edu
+*(509) 954-0349
 ##Bio
 
-Short description yourself, major, and why this major
+I am currently a senior at Eastern Washington University
 
 ## Education 
 
